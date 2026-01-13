@@ -1,0 +1,16 @@
+# Web Framework
+fastapi
+uvicorn
+python-multipart
+
+# Deep Learning (CNN & MLP)
+tensorflow
+
+# Classical ML & Preprocessing
+scikit-learn
+scikit-image==0.19.3
+joblib
+numpy==1.24.4
+
+# Image Processing
+opencv-python-headless
